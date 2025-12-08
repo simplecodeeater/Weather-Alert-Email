@@ -1,11 +1,12 @@
 import requests
 import smtplib
+import os
 
-MY_LAT = -12.282760
-MY_LONG = -75.317291
+MY_LAT = 12.971599
+MY_LONG = 77.594566
 
 
-api_key = "9064854120917ec4684c8e4dedbc825a"
+api_key = os.getenv("App_key")
 request_url = "https://api.openweathermap.org/data/2.5/forecast"
 
 weather_param = {
